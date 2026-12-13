@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
-  <title>For Bian — Pink & Blue Birthday Surprise</title>
+  <title>For Bian — Birthday Surprise</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
@@ -14,21 +14,18 @@
 </head>
 <body>
 
+  <audio id="bgMusic" loop preload="auto">
+    <source src="./musik/musik.mp3" type="audio/mpeg">
+  </audio>
+
   <div class="stars" aria-hidden="true"></div>
   <div class="gold-orb orb-one"></div>
   <div class="gold-orb orb-two"></div>
 
-  <!-- PEMUTAR MUSIK -->
-  <audio id="bgMusic" loop preload="auto">
-    <source src="musik.mp3" type="audio/mpeg">
-  </audio>
-
   <main>
 
-    <!-- HOME -->
     <section class="screen hero" id="home">
       <p class="eyebrow">✦ A LITTLE SURPRISE FOR BIAN ✦</p>
-
       <h1>Someone Special<br><em>Deserves the Best</em></h1>
 
       <p class="sub">
@@ -46,39 +43,30 @@
         Counting down to December 15, 2026
       </p>
 
-      <button class="gold-btn" onclick="starSurprise()">
+      <button class="gold-btn" onclick="startSurprise()">
         A surprise for you <span>♡</span>
       </button>
 
       <span class="scroll-hint">SCROLL TO EXPLORE ↓</span>
     </section>
 
-    <!-- GIFT -->
     <section class="screen gift" id="gift">
       <p class="eyebrow">✦ MADE ESPECIALLY FOR YOU ✦</p>
-
       <h2>A Gift for sayanggkuuu🤎</h2>
+      <p class="sub">There is something special waiting for you.</p>
 
-      <p class="sub">
-        There is something special waiting for you.
-      </p>
-
-      <button class="gift-box" id="giftBox"
-        onclick="openGift()" aria-label="Buka hadiah">
+      <button class="gift-box" id="giftBox" onclick="openGift()" aria-label="Buka hadiah">
         <span class="gift-emoji">🎁</span>
         <span class="gift-glow"></span>
       </button>
 
-      <button class="gold-btn" id="openGiftButton"
-        onclick="openGift()">
+      <button class="gold-btn" id="openGiftButton" onclick="openGift()">
         Open your gift ♡
       </button>
     </section>
 
-    <!-- LETTER -->
     <section class="screen letter" id="letter">
       <p class="eyebrow">✦ A LETTER FROM DILA ✦</p>
-
       <h2>Happy Birthday, Bian</h2>
 
       <article class="paper">
@@ -93,10 +81,10 @@
         </p>
 
         <p>
-          Terima kasih sudah menjadi bagian dari cerita
-          dan hari-hari yang berharga ini. Semoga semua
-          hal baik yang kamu harapkan bisa datang satu
-          per satu, di waktu yang paling tepat.
+          Terima kasih sudah menjadi bagian dari cerita dan
+          hari-hari yang berharga ini. Semoga semua hal baik
+          yang kamu harapkan bisa datang satu per satu,
+          di waktu yang paling tepat.
         </p>
 
         <p>
@@ -105,16 +93,11 @@
           kesayangan aku yang hebat.
         </p>
 
-        <p>
-          kamu akan selalu menjadi kesayangan ku dan
-          lelaki FAVORIT KU ♡♡♡
-        </p>
-
+        <p>kamu akan selalu menjadi kesayangan ku dan lelaki FAVORIT KU ♡♡♡</p>
         <p>I LOVE YOU CINTAKUU 💕</p>
 
         <p class="sign">
-          With love,<br>
-          <span>Dila ♡</span>
+          With love,<br><span>Dila ♡</span>
         </p>
       </article>
 
@@ -123,73 +106,35 @@
       </button>
     </section>
 
-    <!-- GALLERY -->
     <section class="screen gallery" id="gallery">
       <p class="eyebrow">✦ LITTLE PIECES OF HAPPINESS ✦</p>
-
       <h2>Our Memories</h2>
-
-      <p class="sub">
-        A few moments that are worth remembering.
-      </p>
+      <p class="sub">A few moments that are worth remembering.</p>
 
       <div class="photos">
-        <figure>
-          <img src="photos/foto 1.jpeg" alt="Kenangan 1">
-          <figcaption>beautiful days</figcaption>
-        </figure>
-
-        <figure>
-          <img src="photos/foto 2.jpeg" alt="Kenangan 2">
-          <figcaption>little moments</figcaption>
-        </figure>
-
-        <figure>
-          <img src="photos/foto 3.jpeg" alt="Kenangan 3">
-          <figcaption>big smiles</figcaption>
-        </figure>
-
-        <figure>
-          <img src="photos/foto 4.jpeg" alt="Kenangan 4">
-          <figcaption>our story</figcaption>
-        </figure>
-
-        <figure>
-          <img src="photos/foto 5.jpeg" alt="Kenangan 5">
-          <figcaption>the little things</figcaption>
-        </figure>
-
-        <figure>
-          <img src="photos/foto 6.jpeg" alt="Kenangan 6">
-          <figcaption>to remember</figcaption>
-        </figure>
+        <figure><img src="foto 1.jpeg" alt="Kenangan 1"><figcaption>beautiful days</figcaption></figure>
+        <figure><img src="foto 2.jpeg" alt="Kenangan 2"><figcaption>little moments</figcaption></figure>
+        <figure><img src="foto 3.jpeg" alt="Kenangan 3"><figcaption>big smiles</figcaption></figure>
+        <figure><img src="foto 4.jpeg" alt="Kenangan 4"><figcaption>our story</figcaption></figure>
+        <figure><img src="foto 5.jpeg" alt="Kenangan 5"><figcaption>the little things</figcaption></figure>
+        <figure><img src="foto 6.jpeg" alt="Kenangan 6"><figcaption>to remember</figcaption></figure>
       </div>
 
-      <p class="tiny">our Memories❤︎</p>
-
-      <button class="gold-btn" onclick="showSection('moment')">
-        One more thing ♡
-      </button>
+      <p class="tiny">our Memories ❤︎</p>
+      <button class="gold-btn" onclick="showSection('moment')">One more thing ♡</button>
     </section>
 
-    <!-- VIDEO -->
     <section class="screen moment" id="moment">
       <p class="eyebrow">✦ A MOMENT FOR YOU ✦</p>
-
       <h2>Our Special Moments</h2>
-
-      <p class="sub">
-        A video to keep a little memory close,
-        forever in our heart.
-      </p>
+      <p class="sub">A video to keep a little memory close, forever in our heart.</p>
 
       <div class="video-frame">
         <video controls poster="photos/video-cover.jpg">
           <source src="your-video.mp4" type="video/mp4">
           Browser kamu tidak mendukung video.
         </video>
-
-        <p>Our Spesial Memories❤︎</p>
+        <p>Our Special Memories ❤︎</p>
       </div>
 
       <button class="gold-btn" onclick="showSection('final')">
@@ -197,10 +142,8 @@
       </button>
     </section>
 
-    <!-- FINAL -->
     <section class="screen final" id="final">
       <p class="eyebrow">✦ FROM DILA, WITH LOVE ✦</p>
-
       <h2>Happy Birthday, sayanggkuuu🤎</h2>
 
       <p class="sub">
@@ -209,7 +152,6 @@
       </p>
 
       <h1 class="forever">You deserve the best.</h1>
-
       <p class="tiny">Thank you for being you. — Dila ♡</p>
 
       <button class="gold-btn" onclick="showSection('home')">
