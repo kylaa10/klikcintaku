@@ -55,26 +55,12 @@ function showSection(id) {
 }
 
 
-// ==================================
-// MUSIK KASIH PUTIH
-// ==================================
+
+ // ==================================
+ // MUSIK KASIH PUTIH
+ // ==================================
 
 const music = document.getElementById("bgMusic");
-const musicButton = document.getElementById("musicToggle");
-
-let musicStarted = false;
-
-function updateMusicButton() {
-  if (!musicButton) return;
-
-  if (!music.paused) {
-    musicButton.textContent = "♫ Music On";
-    musicButton.classList.add("playing");
-  } else {
-    musicButton.textContent = "♫ Play Music";
-    musicButton.classList.remove("playing");
-  }
-}
 
 async function playMusic() {
   if (!music) return;
@@ -82,34 +68,18 @@ async function playMusic() {
   try {
     music.volume = 0.5;
     await music.play();
-    musicStarted = true;
-    updateMusicButton();
+    console.log("Musik berhasil diputar");
   } catch (error) {
-    console.log("Musik menunggu interaksi pengunjung.");
-    updateMusicButton();
+    console.log("Musik gagal diputar:", error);
   }
 }
 
-musicButton.addEventListener("click", async () => {
-  if (music.paused) {
-    await playMusic();
-  } else {
-    music.pause();
-    updateMusicButton();
-  }
-});
-
-// Coba autoplay ketika website dibuka.
-// Jika browser menolak, musik bisa diputar melalui tombol.
-window.addEventListener("load", () => {
+// Musik dimulai ketika tombol surprise ditekan
+function startSurprise() {
   playMusic();
-});
+  showSection("gift");
+}
 
-music.addEventListener("play", updateMusicButton);
-music.addEventListener("pause", updateMusicButton);
-music.addEventListener("error", () => {
-  musicButton.textContent = "Musik tidak ditemukan";
-});
 
 
 // ==================================
@@ -261,7 +231,7 @@ function createSparkles() {
 
 let giftOpened = false;
 
-async function openGift() {
+function openGift() {
   if (giftOpened) return;
 
   giftOpened = true;
