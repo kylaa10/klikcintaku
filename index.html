@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>For Bian — Pink & Blue Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="gold-orb orb-one"></div><div class="gold-orb orb-two"></div>
+
+  <main>
+    <section class="screen hero" id="home">
+      <p class="eyebrow">✦ A LITTLE SURPRISE FOR BIAN ✦</p>
+      <h1>Someone Special<br><em>Deserves the Best</em></h1>
+      <p class="sub">A little countdown for your special day, Fabian anuraga akmal.</p>
+      <div class="countdown" aria-label="Countdown ulang tahun">
+        <div><strong id="days">00</strong><span>DAYS</span></div>
+        <div><strong id="hours">00</strong><span>HOURS</span></div>
+        <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <p class="tiny" id="countdown-note">Counting down to December 15, 2026</p>
+      <button class="gold-btn" onclick="showSection('gift')">A surprise for you <span>♡</span></button>
+      <span class="scroll-hint">SCROLL TO EXPLORE ↓</span>
+    </section>
+
+    <section class="screen gift" id="gift">
+      <p class="eyebrow">✦ MADE ESPECIALLY FOR YOU ✦</p>
+      <h2>A Gift for sayanggkuuu🤎</h2>
+      <p class="sub">There is something special waiting for you.</p>
+      <button class="gift-box" onclick="showSection('letter')" aria-label="Buka hadiah">
+        <span class="gift-emoji">🎁</span><span class="gift-glow"></span>
+      </button>
+      <button class="gold-btn" onclick="showSection('letter')">Open your gift ♡</button>
+    </section>
+
+    <section class="screen letter" id="letter">
+      <p class="eyebrow">✦ A LETTER FROM DILA ✦</p>
+      <h2>Happy Birthday, Bian</h2>
+      <article class="paper">
+        <p class="salute">Dear Bian,</p>
+        <p>Happy birthday Sayang! Hari ini adalah hari spesial untuk seseorang yang juga spesial. Semoga di usia yang baru ini, kamu selalu diberi kesehatan, kebahagiaan, kelancaran dalam setiap urusan, dan banyak alasan untuk tersenyum.</p>
+        <p>Terima kasih sudah menjadi bagian dari cerita dan hari-hari yang berharga ini. Semoga semua hal baik yang kamu harapkan bisa datang satu per satu, di waktu yang paling tepat.</p>
+        <p>Jangan lupa untuk selalu menghargai diri sendiri, menikmati setiap proses, dan tetap menjadi kesayangan aku yang hebat.</p>
+        <p>kamu akan selalu menjadi kesayangan ku dan lelaki FAVORIT KU ♡♡♡</p>
+        <p> I LOVE YOU CINTAKUU 💕</p>
+
+        <p class="sign">With love,<br><span>Dila ♡</span></p>
+      </article>
+      <button class="gold-btn" onclick="showSection('gallery')">Our little memories <span>→</span></button>
+    </section>
+
+    <section class="screen gallery" id="gallery">
+      <p class="eyebrow">✦ LITTLE PIECES OF HAPPINESS ✦</p>
+      <h2>Our Memories</h2>
+      <p class="sub">A few moments that are worth remembering.</p>
+      <div class="photos">
+        <figure><img src="photos/foto 1.jpeg" alt="Kenangan 1"><figcaption>beautiful days</figcaption></figure>
+        <figure><img src="photos/foto 2.jpeg" alt="Kenangan 2"><figcaption>little moments</figcaption></figure>
+        <figure><img src="photos/foto 3.jpeg" alt="Kenangan 3"><figcaption>big smiles</figcaption></figure>
+        <figure><img src="photos/foto 4.jpeg" alt="Kenangan 4"><figcaption>our story</figcaption></figure>
+        <figure><img src="photos/foto 5.jpeg" alt="Kenangan 5"><figcaption>the little things</figcaption></figure>
+        <figure><img src="photos/foto 6.jpeg" alt="Kenangan 6"><figcaption>to remember</figcaption></figure>
+      </div>
+      <p class="tiny"> our Memories❤︎ </p>
+      <button class="gold-btn" onclick="showSection('moment')">One more thing ♡</button>
+    </section>
+
+    <section class="screen moment" id="moment">
+      <p class="eyebrow">✦ A MOMENT FOR YOU ✦</p>
+      <h2>Our Special Moments</h2>
+      <p class="sub">A video to keep a little memory close, forever in our heart.</p>
+      <div class="video-frame">
+        <video controls poster="photos/video-cover.jpg">
+          <source src="your-video.mp4" type="video/mp4">
+          Browser kamu tidak mendukung video.
+        </video>
+        <p>Our Spesial Memories❤︎ </p>
+      </div>
+      <button class="gold-btn" onclick="showSection('final')">The last surprise <span>♡</span></button>
+    </section>
+
+    <section class="screen final" id="final">
+      <p class="eyebrow">✦ FROM DILA, WITH LOVE ✦</p>
+      <h2>Happy Birthday, sayanggkuuu🤎</h2>
+      <p class="sub">May this new chapter bring you<br>peace, laughter, and beautiful things.</p>
+      <h1 class="forever">You deserve the best.</h1>
+      <p class="tiny">Thank you for being you. — Dila ♡</p>
+      <button class="gold-btn" onclick="showSection('home')">Replay the surprise ↻</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
