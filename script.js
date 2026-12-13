@@ -236,9 +236,6 @@ function openGift() {
 
   giftOpened = true;
 
-  // Putar musik saat pengunjung menekan kado
-  await playMusic();
-
   const gift = document.getElementById("giftBox");
   const button = document.getElementById("openGiftButton");
 
